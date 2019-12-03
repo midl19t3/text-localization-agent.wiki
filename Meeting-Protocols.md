@@ -34,7 +34,7 @@ _This page contains the protocols of the weekly meetings that take place every T
 *  **Goal** for next week: read paper(!), find out how the agent currently deals with multiple text objects in single image, send slides until Friday noon, 29.11. 
 
 # Meeting 03.12.19
-* Current status: 
+* Current status: evaluated multi word performance of current agent
 * Learnings from scene detection paper: maybe consider the different approach on actions (3^2 actions: 3 for each corner of rectangle), extended history (up to 25 recent actions), dense reward function vs our sparse one
 * Problem: Loss increases the first 300k steps although epsilon decreases -> inspect how the loss is calculated in detail in chainer
 * maybe two kinds of triggers: one for "found word" and one for "found all words"
