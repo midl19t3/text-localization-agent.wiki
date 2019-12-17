@@ -45,4 +45,4 @@ _This page contains the protocols of the weekly meetings that take place every T
 # Meeting 10.12.19
 * if time in the end: when good performance is reached during training, present agent not perfectly marked words/his own marking for that image -> agent may learn better from own marking decision
 * Current status: implemented IoR: agent detects multiple word instances in same image well in simple data set
-* **Goal** for next week: train on difficult sign data set, use evaluation framework (e.g. avg precision; _deteval_), test different triggers (black box, blurr, denoising, white noise), refine marking after trigger, 2nd trigger
+* **Goal** for next week: train on difficult sign data set, use evaluation framework (e.g. avg precision; _deteval_), test different IoR markers (black box, blurr, denoising, white noise), refine marking after trigger, 2nd trigger
