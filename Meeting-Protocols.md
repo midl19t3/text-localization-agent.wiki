@@ -46,3 +46,23 @@ _This page contains the protocols of the weekly meetings that take place every T
 * if time in the end: when good performance is reached during training, present agent not perfectly marked words/his own marking for that image -> agent may learn better from own marking decision
 * Current status: implemented IoR: agent detects multiple word instances in same image well in simple data set
 * **Goal** for next week: train on difficult sign data set, use evaluation framework (e.g. avg precision; _deteval_), test different IoR markers (black box, blurr, denoising, white noise), refine marking after trigger, 2nd trigger
+
+# Meeting 17.12.19
+- Progress since last week: Evaluation Metrics, Image Masker
+    * couldn't train because of missing sign dataset
+- Discussion: Evaluation Metrics
+    * Avg Precision requires sorting by confidence scores which we don't have (only action values), for now just set confidence=1 for all trigger boxes
+    * Current implementation not based on Deteval, but may be needed later for split/merge
+- Experiment Evaluation
+    * Problem: Agent sometimes zooms in too narrow on single word leaving a remaining character that it will recognize again
+        *💡Preprocessing: Make bounding boxes larger (wider) - proposed by Christian
+        *💡Change reward depending on overlap situation (i.e. prefer fully overlapping, slightly larger bounding boxes)
+- **TODOs** for next time
+    * Run many experiments with training & evaluation
+        1) Sign dataset
+        2) Different marker types rectangle, gauss
+        3) Full playout training
+        4) 2nd trigger action
+    * Look into evaluation metrics for Robos Reading Challenge 2015 (ICDAR) @Janusch 
+    * Setup project on D05 @EricFischer 
+    * Find & implement solution for partial word problem @all
