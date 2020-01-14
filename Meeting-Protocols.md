@@ -73,6 +73,8 @@ _This page contains the protocols of the weekly meetings that take place every T
    * agent zooming in too much leaving out a character (old problem)
    * agent "hopping around" unneccesarily steps after detecting all text instances
    * agent detecting leftover letters that are not covered by IoR marker
+- Idea for postprocessing by Christian: use non-max suppression to remove highly overlapping bboxes
+   * -> e.g. IoU > 0.5 with the bbox that the agent received the highest reward which is considered the "best" bbox
 
 **Goal** for next week:
    * Get baseline metrics for generate_data (to compare with sign data) @JanuschJacoby 
