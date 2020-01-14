@@ -66,3 +66,18 @@ _This page contains the protocols of the weekly meetings that take place every T
     * Look into evaluation metrics for Robos Reading Challenge 2015 (ICDAR) @Janusch 
     * Setup project on D05 @EricFischer 
     * Find & implement solution for partial word problem @all
+
+# Meeting 14.01.20
+- Current status: trained on sign dataset showing a quite good performance
+- Problems:
+   * agent zooming in too much leaving out a character (old problem)
+   * agent "hopping around" unneccesarily steps after detecting all text instances
+   * agent detecting leftover letters that are not covered by IoR marker
+
+**Goal** for next week:
+   * Get baseline metrics for generate_data (to compare with sign data) @JanuschJacoby 
+   * Get evaluation metrics for sign_3 (train, validation) @ErikZiegler
+   * Approach 1: Make ground truth bboxes larger during training (preprocessing) @ErikZiegler 
+   * Approach 2: Reward based on overlap @JanuschJacoby
+   * Fix 2nd termination trigger, train+evaluate on sign dataset and generate_data @EricFischer
+
