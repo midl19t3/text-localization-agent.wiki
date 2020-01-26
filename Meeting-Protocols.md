@@ -83,3 +83,15 @@ _This page contains the protocols of the weekly meetings that take place every T
    * Approach 2: Reward based on overlap @JanuschJacoby
    * Fix 2nd termination trigger, train+evaluate on sign dataset and generate_data @EricFischer
 
+# Meeting 21.01.20
+   * Current status:
+      1) good perfermance on sign dataset (90+% precision; overlap reward config was a bit unclear)
+      2) 2nd trigger: quite bad performance on sign dataset (57% precision [later remark])
+
+**Goal** for next week:
+   * specify unclear config (overlap reward; Approach 2)
+   * evaluate Approach 1: (Make ground truth bboxes larger during training)
+   * improve 2nd trigger
+   * train on synth dataset
+
+
