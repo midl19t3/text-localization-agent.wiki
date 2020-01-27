@@ -87,11 +87,12 @@ _This page contains the protocols of the weekly meetings that take place every T
    * Current status:
       1) good perfermance on sign dataset (90+% precision; overlap reward config was a bit unclear)
       2) 2nd trigger: quite bad performance on sign dataset (57% precision [later remark])
+   * Ideas for final presentation (until next week for feedback a priori)
+   * Reduce RAM usage by processing numpy file instead of json
 
 **Goal** for next week:
    * specify unclear config (overlap reward; Approach 2)
    * evaluate Approach 1: (Make ground truth bboxes larger during training)
    * improve 2nd trigger
    * train on synth dataset
-
 
