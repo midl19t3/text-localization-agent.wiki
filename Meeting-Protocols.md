@@ -96,3 +96,10 @@ _This page contains the protocols of the weekly meetings that take place every T
    * improve 2nd trigger
    * train on synth dataset
 
+# Meeting 04.02.20
+   * Idea from Christian: if Q value stagnates: automatically lower learning rate for smaller steps (cf. ada optimizer)
+   * Deadline for report: 29.02.20-23:59:59
+   * Structure for report: base paper in method (not in related work); research gap?; text loc with reinforcement learning differences
+   * send paper 1 week before deadline for brief feedback
+   * Goals for next weeks: do more experiments, merge all tested methods to one combined approach; test this approach against synthtext dataset, sign1 dataset
+   * 
