@@ -105,4 +105,3 @@ _This page contains the protocols of the weekly meetings that take place every T
    * Structure for report: base paper in method (not in related work); research gap?; text loc with reinforcement learning differences
    * send paper 1 week before deadline for brief feedback
    * Goals for next weeks: do more experiments, merge all tested methods to one combined approach; test this approach against synthtext dataset, sign1 dataset
-   * 
