@@ -96,6 +96,9 @@ _This page contains the protocols of the weekly meetings that take place every T
    * improve 2nd trigger
    * train on synth dataset
 
+# Meeting 28.01.20
+   * TODO
+
 # Meeting 04.02.20
    * Idea from Christian: if Q value stagnates: automatically lower learning rate for smaller steps (cf. ada optimizer)
    * Deadline for report: 29.02.20-23:59:59
